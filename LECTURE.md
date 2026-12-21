@@ -24,6 +24,12 @@ The project notes are public. You’ll need an account to use the app and an inv
 
 ## Release notes · 已发布
 
+### v92 · Permanent access
+
+Administrators can remove an account’s expiry date without changing its role or monthly quota. A renewal from an older admin page won’t shorten permanent access.
+
+管理员可以将账号设为永久有效。账号角色和每月用量上限保持不变。
+
 ### v91 · A more consistent workspace
 
 The slide, compact window, search and export controls now line up. Settings use consistent menus and keep their header visible as you scroll.

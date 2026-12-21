@@ -14,4 +14,6 @@ When a lecturer moves on before you’ve understood a sentence, press **2**. Lec
 
 [![Sample physics lecture with English and Chinese captions. The current sentence is highlighted.](assets/captions.png)](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator)
 
+[**v92 · Account access**](https://github.com/draymondchen23-beep/draymondchen23-beep/blob/main/LECTURE.md) · Administrators can now grant permanent access while keeping monthly usage limits in place.
+
 **In development** · Ask Clara follow-up questions about a lecture, switch between English and Chinese menus, and review on a phone.
