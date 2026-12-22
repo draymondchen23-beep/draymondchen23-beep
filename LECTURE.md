@@ -26,6 +26,12 @@ The project notes are public. You’ll need an account to use the app and an inv
 
 ## Release notes · 已发布
 
+### [v95 · Classroom header](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator) · Mac 0.2.6
+
+Short titles and notes take up less space. Both fields expand as you type and shrink when you delete text. On this Mac, build 0.2.6 kept the Dock icon visible through repeated switches between the main and compact windows and changes to Always on Top.
+
+标题和备注框会随文字增减调整宽度，给顶部工具留出空间。Mac 版 0.2.6 已在本机验证，切换小窗和置顶状态时，程序坞图标持续可见。
+
 ### [v94 · Lecture titles](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator)
 
 The title now comes before the note, matching the sidebar. Click the outlined field or pencil to rename a lecture. On small screens, edit the note from More.

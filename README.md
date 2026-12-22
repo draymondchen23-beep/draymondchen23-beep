@@ -14,6 +14,6 @@ When a lecturer moves on before you’ve understood a sentence, press **2**. Lec
 
 [![Sample physics lecture with English and Chinese captions. The current sentence is highlighted.](assets/captions.png)](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator)
 
-[**v94 · Lecture titles**](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator) · The title comes first, followed by the note. A pencil marks the editable title field.
+[**v95 · Classroom header**](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator) · Title and note fields now fit their text. The Mac build keeps the Dock icon visible when switching to compact mode.
 
 **In development** · See when recording resumes and whether a caption was copied. Also in preview are Clara follow-ups, bilingual menus and mobile review.
