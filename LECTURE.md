@@ -16,6 +16,8 @@ The project notes are public. You’ll need an account to use the app and an inv
 
 ## Development preview · 开发中
 
+- **Slides and revision** — Extract terms from text PDFs locally. Flashcards skip unfinished quotes. Edit a cut-off sentence before retrying. Clara separates the lecturer’s claim from the explanation of how it works.
+- **讲义与复习** — 在本机提取文字版 PDF 的术语。复习卡跳过未说完的引文，截断的尾句可编辑后重试。Clara 将课堂观点和补充解释分开显示。
 - **Captions and notes** — Hide Chinese during a bilingual lecture and bring it back without restarting. See elapsed time and review stages as notes are generated. Cancel or retry while keeping your previous notes.
 - **字幕与笔记** — 双语课堂可随时隐藏和恢复中文，后台继续翻译。生成笔记时可查看耗时和复核进度，取消或重试时保留原有笔记。
 - **Recording and copying** — Check whether macOS is waiting for permission or for audio. Press Resume once while a pause finishes. Pausing also pauses the saved audio. The app shows what it is saving and whether copying a caption succeeded.
