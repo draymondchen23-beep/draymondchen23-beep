@@ -19,6 +19,8 @@ The project notes are public. You’ll need an account to use the app and an inv
 - **Clara** — Ask a question about the lecture, then follow up in the same conversation.
 - **Mobile and language settings** — Review on a smaller screen and switch the interface between English and Chinese.
 - **Desktop** — The compact caption window has a transparent background. A disconnected stream no longer leaves the recording controls locked.
+- **Login and registration** — The forms use less space on short screens. A muted scrollbar appears only when needed.
+- **登录与注册** — 窗口较矮时，表单会收紧间距。只有内容放不下时才显示半透明的灰蓝色滚动条。
 
 这些功能已进入开发版，线上体验以实际发布版本为准。
 
