@@ -24,6 +24,12 @@ The project notes are public. You’ll need an account to use the app and an inv
 
 ## Release notes · 已发布
 
+### [v94 · Lecture titles](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator)
+
+The title now comes before the note, matching the sidebar. Click the outlined field or pencil to rename a lecture. On small screens, edit the note from More.
+
+标题在前，备注在后，顺序与侧边栏一致。点带铅笔图标的输入框即可改名。窄窗口下从「更多」编辑备注。
+
 ### [v93 · Classroom toolbar](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator)
 
 Switch between captions, notes and key terms at the top of the classroom. Search opens on demand. In a narrow window, open the More menu for export. The start screen, recording controls and compact view are unchanged.
