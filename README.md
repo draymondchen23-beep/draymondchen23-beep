@@ -16,4 +16,4 @@ When a lecturer moves on before you’ve understood a sentence, press **2**. Lec
 
 [**v95 · Classroom header**](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator) · Title and note fields now fit their text. The Mac build keeps the Dock icon visible when switching to compact mode.
 
-**In development** · See when recording resumes and whether a caption was copied. Also in preview are Clara follow-ups, bilingual menus and mobile review.
+**In development** · Hide Chinese captions while translation continues. Track note generation and retry without losing previous notes. Recording and copy feedback, Clara follow-ups, bilingual menus and mobile review are also in preview.
