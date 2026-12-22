@@ -24,6 +24,12 @@ The project notes are public. You’ll need an account to use the app and an inv
 
 ## Release notes · 已发布
 
+### [v93 · Classroom toolbar](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator)
+
+Switch between captions, notes and key terms at the top of the classroom. Search opens on demand. In a narrow window, open the More menu for export. The start screen, recording controls and compact view are unchanged.
+
+顶部可切换字幕、笔记和术语，也能打开课件、小窗和搜索。窄窗口下可从「更多」导出笔记。开课区、录音控制条和小窗内的布局保持原样。
+
 ### v92 · Permanent access
 
 Administrators can remove an account’s expiry date without changing its role or monthly quota. A renewal from an older admin page won’t shorten permanent access.
