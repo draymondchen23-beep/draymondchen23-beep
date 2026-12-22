@@ -16,4 +16,4 @@ When a lecturer moves on before you’ve understood a sentence, press **2**. Lec
 
 [**v94 · Lecture titles**](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator) · The title comes first, followed by the note. A pencil marks the editable title field.
 
-**In development** · Ask Clara follow-up questions about a lecture, switch between English and Chinese menus, and review on a phone.
+**In development** · See when recording resumes and whether a caption was copied. Also in preview are Clara follow-ups, bilingual menus and mobile review.

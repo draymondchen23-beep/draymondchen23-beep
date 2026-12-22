@@ -16,6 +16,8 @@ The project notes are public. You’ll need an account to use the app and an inv
 
 ## Development preview · 开发中
 
+- **Recording and copying** — Check whether macOS is waiting for permission or for audio. Press Resume once while a pause finishes. Pausing also pauses the saved audio. The app shows what it is saving and whether copying a caption succeeded.
+- **录音与复制** — 区分等待系统授权和等待音频。暂停时同步暂停音频文件的录制，点一次就能排队恢复。结束时提示实际保存的内容，复制字幕后显示结果。
 - **Clara** — Ask a question about the lecture, then follow up in the same conversation.
 - **Mobile and language settings** — Review on a smaller screen and switch the interface between English and Chinese.
 - **Desktop** — The compact caption window has a transparent background. A disconnected stream no longer leaves the recording controls locked.
