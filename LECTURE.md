@@ -16,12 +16,6 @@ The project notes are public. You’ll need an account to use the app and an inv
 
 ## Development preview · 开发中
 
-- **Slides and revision** — Extract terms from text PDFs locally. Flashcards skip unfinished quotes. Edit a cut-off sentence before retrying. Clara separates the lecturer’s claim from the explanation of how it works.
-- **讲义与复习** — 在本机提取文字版 PDF 的术语。复习卡跳过未说完的引文，截断的尾句可编辑后重试。Clara 将课堂观点和补充解释分开显示。
-- **Captions and notes** — Hide Chinese during a bilingual lecture and bring it back without restarting. See elapsed time and review stages as notes are generated. Cancel or retry while keeping your previous notes.
-- **字幕与笔记** — 双语课堂可随时隐藏和恢复中文，后台继续翻译。生成笔记时可查看耗时和复核进度，取消或重试时保留原有笔记。
-- **Recording and copying** — Check whether macOS is waiting for permission or for audio. Press Resume once while a pause finishes. Pausing also pauses the saved audio. The app shows what it is saving and whether copying a caption succeeded.
-- **录音与复制** — 区分等待系统授权和等待音频。暂停时同步暂停音频文件的录制，点一次就能排队恢复。结束时提示实际保存的内容，复制字幕后显示结果。
 - **Clara** — Ask a question about the lecture, then follow up in the same conversation.
 - **Mobile and language settings** — Review on a smaller screen and switch the interface between English and Chinese.
 - **Desktop** — The compact caption window has a transparent background. A disconnected stream no longer leaves the recording controls locked.
@@ -29,6 +23,19 @@ The project notes are public. You’ll need an account to use the app and an inv
 这些功能已进入开发版，线上体验以实际发布版本为准。
 
 ## Release notes · 已发布
+
+### [v96 · Live captions and revision](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator) · Mac 0.2.7
+
+- **Slides and revision** — Extract terms from text PDFs locally. Flashcards skip unfinished quotes. Edit a cut-off sentence before retrying. The Explain action separates the lecturer’s claim from the explanation of how it works.
+- **讲义与复习** — 在本机提取文字版 PDF 的术语。复习卡跳过未说完的引文，截断的尾句可编辑后重试。「解释」会将课堂观点和补充解释分开显示。
+- **Captions and notes** — Hide Chinese during a bilingual lecture and bring it back without restarting. See elapsed time and review stages as notes are generated. Cancel or retry while keeping your previous notes.
+- **字幕与笔记** — 双语课堂可随时隐藏和恢复中文，后台继续翻译。生成笔记时可查看耗时和复核进度，取消或重试时保留原有笔记。
+- **Recording and copying** — Mac 0.2.7 shows whether macOS is waiting for permission or for audio. Press Resume once while a pause finishes. Pausing also pauses the saved audio. The app shows what it is saving and whether copying a caption succeeded.
+- **录音与复制** — Mac 0.2.7 区分等待系统授权和等待音频。暂停时同步暂停音频文件的录制，点一次就能排队恢复。结束时提示实际保存的内容，复制字幕后显示结果。
+
+If a previous import only shows “Slide 1”, import it again. Image-only PDFs still support preview without text extraction.
+
+旧讲义若只显示「Slide 1」，请重新导入。纯图片 PDF 可以预览，暂不支持文字识别。
 
 ### [v95 · Classroom header](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator) · Mac 0.2.6
 
