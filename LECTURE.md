@@ -16,7 +16,8 @@ The project notes are public. You’ll need an account to use the app and an inv
 
 ## Development preview · 开发中
 
-- **[Caption lab · 字幕测试](https://github.com/draymondchen23-beep/lecture-translator/tree/codex/draymondchen23-beep/experiments/lecture-audio)** — Seven local test pages compare caption timing, quiet speech and false captions during music. Six providers completed the initial sample set. This experiment is separate from the live app.
+- **Caption lab · 字幕测试** — Seven local test pages compare caption timing, quiet speech and false captions during music. Six routes completed the initial sample set. This experiment is separate from the live app.
+  用同一组课堂、轻声和音乐片段测试了六组方案。还有一组尚未完成，结果仅供比较。
 
 - **Lecture vocabulary experiment · 未上线** — A synchronized replay used Apple for fast English drafts and Whisper to double-check terms against the slides. It recovered some missed names, but technical vocabulary and numbers still need review.
   苹果先给出英文草稿，Whisper 再结合课件核对术语。实验找回了部分专名，仍有漏词和数字偏差，尚未上线。
