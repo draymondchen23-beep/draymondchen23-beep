@@ -17,3 +17,5 @@ When a lecturer moves on before you’ve understood a sentence, press **2**. Lec
 [**v96 · Live captions and revision**](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator) · Hide Chinese while translation continues, see how far notes have progressed and pick up terms from text PDFs. Flashcards skip unfinished quotes. Mac 0.2.7 adds clearer audio startup messages.
 
 **In development** · Clara follow-ups, a bilingual interface switch, mobile review, and a more compact login/registration layout with subtle theme-matching scrollbars.
+
+**Research preview · 未上线** · Testing whether lecture slides can help catch misheard academic terms before translation. [Experiment notes](https://github.com/draymondchen23-beep/draymondchen23-beep/blob/codex/draymondchen23-beep/LECTURE.md)

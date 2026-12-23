@@ -16,6 +16,9 @@ The project notes are public. You’ll need an account to use the app and an inv
 
 ## Development preview · 开发中
 
+- **Lecture vocabulary experiment · 未上线** — Comparing slide-based checks and on-device speech recognition. Both recovered missed terms in a sample lecture. A text check also changed a correct phrase in a control sentence, so automatic correction remains experimental.
+  正在测试用课件词表和本地语音识别核对专业词。部分错词可以找回，但仍有误改风险，尚未上线。
+
 - **Clara** — Ask a question about the lecture, then follow up in the same conversation.
 - **Mobile and language settings** — Review on a smaller screen and switch the interface between English and Chinese.
 - **Desktop** — The compact caption window has a transparent background. A disconnected stream no longer leaves the recording controls locked.
