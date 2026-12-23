@@ -18,4 +18,4 @@ When a lecturer moves on before you’ve understood a sentence, press **2**. Lec
 
 **In development** · Clara follow-ups, a bilingual interface switch, mobile review, and a more compact login/registration layout with subtle theme-matching scrollbars.
 
-**Research preview · 未上线** · Testing whether lecture slides can help catch misheard academic terms before translation. [Experiment notes](https://github.com/draymondchen23-beep/draymondchen23-beep/blob/codex/draymondchen23-beep/LECTURE.md)
+**Research preview · 未上线** · Testing two on-device recognizers together to check lecture terms before translation. [Experiment notes](https://github.com/draymondchen23-beep/draymondchen23-beep/blob/codex/draymondchen23-beep/LECTURE.md)
