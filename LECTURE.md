@@ -19,8 +19,8 @@ The project notes are public. You’ll need an account to use the app and an inv
 - **Caption lab · 字幕测试** — Seven local test pages compare caption timing, quiet speech and false captions during music. Six routes completed the initial sample set. This experiment is separate from the live app.
   用同一组课堂、轻声和音乐片段测试了六组方案。还有一组尚未完成，结果仅供比较。
 
-- **Lecture vocabulary experiment · 未上线** — A synchronized replay used Apple for fast English drafts and Whisper to double-check terms against the slides. It recovered some missed names, but technical vocabulary and numbers still need review.
-  苹果先给出英文草稿，Whisper 再结合课件核对术语。实验找回了部分专名，仍有漏词和数字偏差，尚未上线。
+- **Lecture vocabulary experiment · 未上线** — Two on-device recognizers check technical terms and spoken quantities. Only recurring terms heard in the audio become hints. Tests include similar everyday phrases and genuine numbers.
+  两个本地识别器交叉核对课件术语和数字。课件中的高频词需要先在音频里得到确认，才会用于提示。测试也覆盖了容易混淆的普通表达和真实数字。
 
 - **Clara** — Ask a question about the lecture, then follow up in the same conversation.
 - **Mobile and language settings** — Review on a smaller screen and switch the interface between English and Chinese.
