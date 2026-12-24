@@ -16,8 +16,8 @@ The project notes are public. You’ll need an account to use the app and an inv
 
 ## Development preview · 开发中
 
-- **Caption lab · 字幕测试** — Seven local test pages compare caption timing, quiet speech and false captions during music. Six routes completed the initial sample set. This experiment is separate from the live app.
-  用同一组课堂、轻声和音乐片段测试了六组方案。还有一组尚未完成，结果仅供比较。
+- **Caption lab · 字幕测试** — Choose a clip from your own audio and compare translations side by side. Seven test pages also cover timing, quiet speech and false captions during music. Six routes completed the initial sample set. This experiment is separate from the live app.
+  可自选音频片段并排对照译文。已用课堂、轻声和音乐片段测试六组方案。还有一组尚未完成，结果仅供比较。
 
 - **Lecture vocabulary experiment · 未上线** — Two on-device recognizers check technical terms and spoken quantities. Only recurring terms heard in the audio become hints. Tests include similar everyday phrases and genuine numbers.
   两个本地识别器交叉核对课件术语和数字。课件中的高频词需要先在音频里得到确认，才会用于提示。测试也覆盖了容易混淆的普通表达和真实数字。
