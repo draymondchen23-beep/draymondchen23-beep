@@ -16,13 +16,55 @@ The project notes are public. You’ll need an account to use the app and an inv
 
 ## Development preview · 开发中
 
+- **Caption lab · 字幕测试** — Choose a clip from your own audio and compare translations side by side. Seven test pages also cover timing, quiet speech and false captions during music. Six routes completed the initial sample set. This experiment is separate from the live app.
+  可自选音频片段并排对照译文。已用课堂、轻声和音乐片段测试六组方案。还有一组尚未完成，结果仅供比较。
+
+- **Lecture vocabulary experiment · 未上线** — Two on-device recognizers check technical terms and spoken quantities. Only recurring terms heard in the audio become hints. Tests include similar everyday phrases and genuine numbers.
+  两个本地识别器交叉核对课件术语和数字。课件中的高频词需要先在音频里得到确认，才会用于提示。测试也覆盖了容易混淆的普通表达和真实数字。
+
+- **Three-way caption lab · 未上线** — Compare Apple Speech with Whisper and lecture context, cloud Paraformer, and Apple Speech alone. Each translates the same audio into Chinese. Hide the names during replay to rate the results.
+  在 Mac 上用同一段音频对照 C 上下文预译、Paraformer 和 Mac 原生识别。回放时可以先盲评，再揭晓方案名称。
+
 - **Clara** — Ask a question about the lecture, then follow up in the same conversation.
 - **Mobile and language settings** — Review on a smaller screen and switch the interface between English and Chinese.
 - **Desktop** — The compact caption window has a transparent background. A disconnected stream no longer leaves the recording controls locked.
+- **Login and registration** — The forms use less space on short screens. A muted scrollbar appears only when needed.
+- **登录与注册** — 窗口较矮时，表单会收紧间距。只有内容放不下时才显示半透明的灰蓝色滚动条。
 
 这些功能已进入开发版，线上体验以实际发布版本为准。
 
 ## Release notes · 已发布
+
+### [v96 · Live captions and revision](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator) · Mac 0.2.7
+
+- **Slides and revision** — Extract terms from text PDFs locally. Flashcards skip unfinished quotes. Edit a cut-off sentence before retrying. The Explain action separates the lecturer’s claim from the explanation of how it works.
+- **讲义与复习** — 在本机提取文字版 PDF 的术语。复习卡跳过未说完的引文，截断的尾句可编辑后重试。「解释」会将课堂观点和补充解释分开显示。
+- **Captions and notes** — Hide Chinese during a bilingual lecture and bring it back without restarting. See elapsed time and review stages as notes are generated. Cancel or retry while keeping your previous notes.
+- **字幕与笔记** — 双语课堂可随时隐藏和恢复中文，后台继续翻译。生成笔记时可查看耗时和复核进度，取消或重试时保留原有笔记。
+- **Recording and copying** — Mac 0.2.7 shows whether macOS is waiting for permission or for audio. Press Resume once while a pause finishes. Pausing also pauses the saved audio. The app shows what it is saving and whether copying a caption succeeded.
+- **录音与复制** — Mac 0.2.7 区分等待系统授权和等待音频。暂停时同步暂停音频文件的录制，点一次就能排队恢复。结束时提示实际保存的内容，复制字幕后显示结果。
+
+If a previous import only shows “Slide 1”, import it again. Image-only PDFs still support preview without text extraction.
+
+旧讲义若只显示「Slide 1」，请重新导入。纯图片 PDF 可以预览，暂不支持文字识别。
+
+### [v95 · Classroom header](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator) · Mac 0.2.6
+
+Short titles and notes take up less space. Both fields expand as you type and shrink when you delete text. On this Mac, build 0.2.6 kept the Dock icon visible through repeated switches between the main and compact windows and changes to Always on Top.
+
+标题和备注框会随文字增减调整宽度，给顶部工具留出空间。Mac 版 0.2.6 已在本机验证，切换小窗和置顶状态时，程序坞图标持续可见。
+
+### [v94 · Lecture titles](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator)
+
+The title now comes before the note, matching the sidebar. Click the outlined field or pencil to rename a lecture. On small screens, edit the note from More.
+
+标题在前，备注在后，顺序与侧边栏一致。点带铅笔图标的输入框即可改名。窄窗口下从「更多」编辑备注。
+
+### [v93 · Classroom toolbar](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator)
+
+Switch between captions, notes and key terms at the top of the classroom. Search opens on demand. In a narrow window, open the More menu for export. The start screen, recording controls and compact view are unchanged.
+
+顶部可切换字幕、笔记和术语，也能打开课件、小窗和搜索。窄窗口下可从「更多」导出笔记。开课区、录音控制条和小窗内的布局保持原样。
 
 ### v92 · Permanent access
 
