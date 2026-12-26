@@ -18,4 +18,4 @@ When a lecturer moves on before you’ve understood a sentence, press **2**. Lec
 
 **In development** · Clara follow-ups, a bilingual interface switch, mobile review, and a more compact login/registration layout with subtle theme-matching scrollbars.
 
-**Research preview · 未上线** · Testing cross-checks for course terms and spoken numbers, plus a local tool to compare captions on your own audio. [Experiment notes](https://github.com/draymondchen23-beep/draymondchen23-beep/blob/codex/draymondchen23-beep/LECTURE.md)
+**Research preview · 未上线** · Compare three caption paths on the same audio, then rate the replay with the names hidden. I’m also checking how lecture vocabulary helps distinguish technical terms from spoken numbers. [Experiment notes](LECTURE.md)

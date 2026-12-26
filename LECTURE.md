@@ -22,6 +22,9 @@ The project notes are public. You’ll need an account to use the app and an inv
 - **Lecture vocabulary experiment · 未上线** — Two on-device recognizers check technical terms and spoken quantities. Only recurring terms heard in the audio become hints. Tests include similar everyday phrases and genuine numbers.
   两个本地识别器交叉核对课件术语和数字。课件中的高频词需要先在音频里得到确认，才会用于提示。测试也覆盖了容易混淆的普通表达和真实数字。
 
+- **Three-way caption lab · 未上线** — Compare Apple Speech with Whisper and lecture context, cloud Paraformer, and Apple Speech alone. Each translates the same audio into Chinese. Hide the names during replay to rate the results.
+  在 Mac 上用同一段音频对照 C 上下文预译、Paraformer 和 Mac 原生识别。回放时可以先盲评，再揭晓方案名称。
+
 - **Clara** — Ask a question about the lecture, then follow up in the same conversation.
 - **Mobile and language settings** — Review on a smaller screen and switch the interface between English and Chinese.
 - **Desktop** — The compact caption window has a transparent background. A disconnected stream no longer leaves the recording controls locked.
