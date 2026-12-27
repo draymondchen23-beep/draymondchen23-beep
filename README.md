@@ -16,6 +16,8 @@ When a lecturer moves on before you’ve understood a sentence, press **2**. Lec
 
 [**v96 · Live captions and revision**](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator) · Hide Chinese while translation continues, see how far notes have progressed and pick up terms from text PDFs. Flashcards skip unfinished quotes. Mac 0.2.7 adds clearer audio startup messages.
 
+[**General and Ultra · 未上线**](LECTURE.md#recognition-options) · Switch between on-device English recognition on supported Macs and cloud recognition. The recording bar shows remaining time and the Ultra allowance.
+
 **In development** · Clara follow-ups, a bilingual interface switch, mobile review, and a more compact login/registration layout with subtle theme-matching scrollbars.
 
 **Research preview · 未上线** · Compare three caption paths on the same audio, then rate the replay with the names hidden. I’m also checking how lecture vocabulary helps distinguish technical terms from spoken numbers. [Experiment notes](LECTURE.md)

@@ -16,6 +16,14 @@ The project notes are public. You’ll need an account to use the app and an inv
 
 ## Development preview · 开发中
 
+### Recognition options
+
+**General and Ultra · 未上线** — The recording bar lets you choose where speech is recognized and compare Lite, Pro and Max. General keeps audio on a supported Mac. Ultra sends it to Alibaba Cloud. Both use cloud translation for bilingual captions. Ultra time counts toward the monthly total.
+
+在主页下方切换识别方式，查看剩余总课时和其中可用的 Ultra 时长。General 需要新版 Mac 客户端、macOS 26 及英语语音资源。网页只支持 Ultra。套餐和切换功能尚未上线。
+
+### Caption research
+
 - **Caption lab · 字幕测试** — Choose a clip from your own audio and compare translations side by side. Seven test pages also cover timing, quiet speech and false captions during music. Six routes completed the initial sample set. This experiment is separate from the live app.
   可自选音频片段并排对照译文。已用课堂、轻声和音乐片段测试六组方案。还有一组尚未完成，结果仅供比较。
 
