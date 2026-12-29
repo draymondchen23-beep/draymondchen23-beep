@@ -18,6 +18,6 @@ When a lecturer moves on before you’ve understood a sentence, press **2**. Lec
 
 [**v96 · Live captions and revision**](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator) · Hide Chinese while translation continues, see how far notes have progressed and pick up terms from text PDFs. Flashcards skip unfinished quotes. Mac 0.2.7 adds clearer audio startup messages.
 
-**In development · Unreleased** · Clara follow-ups, a bilingual interface switch, mobile review, and a more compact login/registration layout with subtle theme-matching scrollbars. Registration will include an editable study country and an account-based nearest supported hosting region; the UK maps to the Frankfurt entry point only, with no fallback to another region. This preview makes no data-residency or speed claim.
+**In development · Unreleased** · Clara follow-ups, a bilingual interface switch, mobile review, and a more compact login/registration layout with subtle theme-matching scrollbars. Choose where you study at signup and update it in Settings. UK accounts connect through Frankfurt.
 
 **Research preview · 未上线** · Compare three caption paths on the same audio, then rate the replay with the names hidden. I’m also checking how lecture vocabulary helps distinguish technical terms from spoken numbers. [Experiment notes](LECTURE.md)
