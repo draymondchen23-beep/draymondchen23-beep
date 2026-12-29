@@ -48,6 +48,7 @@ Each hour of Ultra uses one hour of the total. Quotas renew monthly on the UTC s
 - **Desktop** — The compact caption window has a transparent background. A disconnected stream no longer leaves the recording controls locked.
 - **Login and registration** — The forms use less space on short screens. A muted scrollbar appears only when needed.
 - **登录与注册** — 窗口较矮时，表单会收紧间距。只有内容放不下时才显示半透明的灰蓝色滚动条。
+- **Registration and study country · 未上线** — Registration will include an editable study country and an account-based nearest supported hosting region. The UK maps to the Frankfurt entry point only; there is no fallback to another region. This preview makes no data-residency or speed claim.
 
 这些功能已进入开发版，线上体验以实际发布版本为准。
 
