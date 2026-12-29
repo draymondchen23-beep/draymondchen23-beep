@@ -14,9 +14,9 @@ When a lecturer moves on before you’ve understood a sentence, press **2**. Lec
 
 [![Sample physics lecture with English and Chinese captions. The current sentence is highlighted.](assets/captions.png)](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator)
 
-[**v96 · Live captions and revision**](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator) · Hide Chinese while translation continues, see how far notes have progressed and pick up terms from text PDFs. Flashcards skip unfinished quotes. Mac 0.2.7 adds clearer audio startup messages.
+[**v97 · General and Ultra**](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator) · Mac 0.2.8 adds on-device English recognition when the English speech assets are installed on macOS 26+; browsers use Ultra only. The same monthly plans remain documented without checkout.
 
-[**General and Ultra · 未上线**](LECTURE.md#recognition-options) · Switch between on-device English recognition on supported Macs and cloud recognition. The recording bar shows remaining time and the Ultra allowance.
+[**v96 · Live captions and revision**](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator) · Hide Chinese while translation continues, see how far notes have progressed and pick up terms from text PDFs. Flashcards skip unfinished quotes. Mac 0.2.7 adds clearer audio startup messages.
 
 **In development** · Clara follow-ups, a bilingual interface switch, mobile review, and a more compact login/registration layout with subtle theme-matching scrollbars.
 

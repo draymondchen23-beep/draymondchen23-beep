@@ -14,13 +14,23 @@ The project notes are public. You’ll need an account to use the app and an inv
 
 ![A sample lesson on frames of reference, shown in the bilingual caption view](assets/captions.png)
 
-## Development preview · 开发中
+## Live release · 已发布
 
 ### Recognition options
 
-**General and Ultra · 未上线** — The recording bar lets you choose where speech is recognized and compare Lite, Pro and Max. General keeps audio on a supported Mac. Ultra sends it to Alibaba Cloud. Both use cloud translation for bilingual captions. Ultra time counts toward the monthly total.
+**v97 · General and Ultra · 已发布** — The recording bar lets you choose where speech is recognized and compare Lite, Pro and Max. General keeps audio on a supported Mac running Mac 0.2.8 with the English speech assets installed on macOS 26+. Ultra sends it to Alibaba Cloud. Both use cloud translation for bilingual captions. Browsers use Ultra only. Ultra time counts toward the monthly total.
 
-在主页下方切换识别方式，查看剩余总课时和其中可用的 Ultra 时长。General 需要新版 Mac 客户端、macOS 26 及英语语音资源。网页只支持 Ultra。套餐和切换功能尚未上线。
+在主页下方切换识别方式，查看剩余总课时和其中可用的 Ultra 时长。General 需要 Mac 0.2.8、macOS 26 及英语语音资源；浏览器只支持 Ultra。套餐对照已上线，但不包含结账功能。
+
+| Plan | Monthly hours | Including Ultra | Month | Quarter | Year |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Lite | 30 | 2 | ¥29 | ¥69 | ¥249 |
+| Pro | 80 | 6 | ¥59 | ¥149 | ¥549 |
+| Max | 120 | 10 | ¥89 | ¥219 | ¥799 |
+
+Each hour of Ultra uses one hour of the total. Quotas renew monthly on the UTC signup anniversary, including quarterly and yearly plans. General reports a cumulative sample count; Ultra is metered on the relay. Existing access expiration and token limits still apply. Admins can assign plans to time-limited accounts without resetting usage. New finite accounts use Lite by default. Admins and existing unlimited accounts retain their access.
+
+## Development preview · 开发中
 
 ### Caption research
 
