@@ -16,6 +16,12 @@ The project notes are public. You’ll need an account to use the app and an inv
 
 ## Live release · 已发布
 
+### [v98 · Mobile web and study location](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator)
+
+Use the recording controls and read captions in portrait or landscape. The interface supports English and Chinese. Choose your study country at signup or change it in Settings between lectures. Beijing is available. Locations assigned to Frankfurt or Singapore cannot register until those services open. The app keeps existing accounts on their previous route until a location is chosen.
+
+手机网页支持横竖屏、触控录音和中英文界面。注册时选择上课地点，课间可在设置中修改。目前仅北京接入点开放。分配至法兰克福或新加坡的地区暂时不能注册，也不会自动改走北京。
+
 ### Recognition options
 
 **v97 · General and Ultra · 已发布** — The recording bar lets you choose where speech is recognized and compare Lite, Pro and Max. General keeps audio on a supported Mac running Mac 0.2.8 with the English speech assets installed on macOS 26+. Ultra sends it to Alibaba Cloud. Both use cloud translation for bilingual captions. Browsers use Ultra only. Ultra time counts toward the monthly total.
@@ -32,6 +38,12 @@ Each hour of Ultra uses one hour of the total. Quotas renew monthly on the UTC s
 
 ## Development preview · 开发中
 
+### iPhone General · 未上线
+
+The iOS 26+ development client uses Apple Speech for on-device US English recognition. Translation still sends text to the cloud. Signing and real-device testing are pending. Safari uses Ultra for cloud recognition.
+
+iPhone 原生客户端正在测试，本机识别美式英语，译文仍需联网。Safari 使用 Ultra 云端识别。
+
 ### Caption research
 
 - **Caption lab · 字幕测试** — Choose a clip from your own audio and compare translations side by side. Seven test pages also cover timing, quiet speech and false captions during music. Six routes completed the initial sample set. This experiment is separate from the live app.
@@ -44,11 +56,7 @@ Each hour of Ultra uses one hour of the total. Quotas renew monthly on the UTC s
   在 Mac 上用同一段音频对照 C 上下文预译、Paraformer 和 Mac 原生识别。回放时可以先盲评，再揭晓方案名称。
 
 - **Clara** — Ask a question about the lecture, then follow up in the same conversation.
-- **Mobile and language settings** — Review on a smaller screen and switch the interface between English and Chinese.
 - **Desktop** — The compact caption window has a transparent background. A disconnected stream no longer leaves the recording controls locked.
-- **Login and registration** — The forms use less space on short screens. A muted scrollbar appears only when needed.
-- **登录与注册** — 窗口较矮时，表单会收紧间距。只有内容放不下时才显示半透明的灰蓝色滚动条。
-- **Registration and study country · 未上线** — Choose where you attend classes at signup or in Settings. The app uses the closest supported access point for that country. UK accounts connect through Frankfurt. If that service is unavailable, the app alerts you and keeps your chosen region. Text may be processed elsewhere.
 
 这些功能已进入开发版，线上体验以实际发布版本为准。
 
