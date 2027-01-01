@@ -14,6 +14,12 @@ When a lecturer moves on before you’ve understood a sentence, press **2**. Lec
 
 [![Sample physics lecture with English and Chinese captions. The current sentence is highlighted.](assets/captions.png)](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator)
 
-[**v92 · Account access**](https://github.com/draymondchen23-beep/draymondchen23-beep/blob/main/LECTURE.md) · Administrators can now grant permanent access while keeping monthly usage limits in place.
+[**v98 · Mobile web and study location**](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator) · Use touch controls in portrait or landscape. Choose your study country at signup or in Settings. Beijing is available. Frankfurt and Singapore are pending activation. [Release notes](LECTURE.md)
 
-**In development** · Ask Clara follow-up questions about a lecture, switch between English and Chinese menus, and review on a phone.
+[**v97 · General and Ultra**](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator) · Mac 0.2.8 adds on-device English recognition when the English speech assets are installed on macOS 26+; browsers use Ultra only. The same monthly plans remain documented without checkout.
+
+[**v96 · Live captions and revision**](https://travel-checklist-wechat.dylandong4u.chatgpt.site/lecture-translator) · Hide Chinese while translation continues, see how far notes have progressed and pick up terms from text PDFs. Flashcards skip unfinished quotes. Mac 0.2.7 adds clearer audio startup messages.
+
+**In development · 未上线** · iPhone General uses an on-device English speech model. The native client still needs signing and device testing. Mobile browsers use Ultra. Clara follow-ups are also in development.
+
+**Research preview · 未上线** · Compare three caption paths on the same audio, then rate the replay with the names hidden. I’m also checking how lecture vocabulary helps distinguish technical terms from spoken numbers. [Experiment notes](LECTURE.md)
